@@ -24,6 +24,7 @@ const App = () => (
             <Route path="/home" element={<Index />} />
             <Route path="/login" element={<Login />} />
             <Route path="/track" element={<Track />} />
+            <Route path="/dashboard" element={<Dashboard />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
