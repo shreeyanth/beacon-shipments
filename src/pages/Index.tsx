@@ -65,7 +65,7 @@ const Index = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="flex items-center gap-3 mb-8 fade-up">
-          <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center" style={{ animation: "blob-float 6s ease-in-out infinite" }}>
+          <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
             <Package className="w-5 h-5 text-primary-foreground" />
           </div>
           <div>
