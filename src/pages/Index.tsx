@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
+import { Link } from "react-router-dom";
 import { generateShipments, type Shipment, type ShipmentStatus, statusConfig } from "@/data/shipments";
 import AmbientBackground from "@/components/AmbientBackground";
 import AnalyticsPanel from "@/components/AnalyticsPanel";
@@ -74,6 +75,9 @@ const Index = () => {
             </h1>
             <p className="text-sm text-muted-foreground">Shipment tracking & analytics</p>
           </div>
+          <Link to="/login" className="ml-auto px-4 py-2 rounded-xl bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors">
+            Staff Login
+          </Link>
         </div>
 
         {/* Analytics */}
