@@ -75,6 +75,9 @@ const Index = () => {
             </h1>
             <p className="text-sm text-muted-foreground">Shipment tracking & analytics</p>
           </div>
+          <Link to="/login" className="ml-auto px-4 py-2 rounded-xl bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors">
+            Staff Login
+          </Link>
         </div>
 
         {/* Analytics */}
