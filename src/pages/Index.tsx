@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
+import { Link } from "react-router-dom";
 import { generateShipments, type Shipment, type ShipmentStatus, statusConfig } from "@/data/shipments";
 import AmbientBackground from "@/components/AmbientBackground";
 import AnalyticsPanel from "@/components/AnalyticsPanel";
