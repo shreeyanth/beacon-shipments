@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useCallback, type ReactNode } from
 export type UserRole = "admin" | "manager" | "driver";
 
 export interface AuthUser {
-  email: string;
+  email?: string;
   phone?: string;
   role: UserRole;
   name: string;
